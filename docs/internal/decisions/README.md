@@ -11,6 +11,7 @@ MAS CAN プロトコル v1 と、主制御のライブラリの**今の決定**�
 | [common.md](common.md) | C- | 共通の土台（物理層、ID の骨格、E-stop、SYNC、起動の知らせ、周期指令の共通の規則、設定の仕組み、他の種類の予約） |
 | [md.md](md.md) | M- | モータードライバー |
 | [servo.md](servo.md) | S- | サーボ |
+| [output.md](output.md) | O- | 汎用出力 |
 | [api.md](api.md) | API- | 主制御のライブラリ |
 | [open.md](open.md) | — | 生きている未決・やり残しの唯一の入口（各メモ・TODO・作業ブランチへの窓口もここに集める） |
 
