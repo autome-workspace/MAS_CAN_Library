@@ -24,7 +24,8 @@ UNCITED = SPEC / "uncited.md"
 LEDGER = ROOT / "docs/internal/decisions"
 
 # 仕様書が全部を扱う台帳
-COVER = ["docs/internal/decisions/common.md", "docs/internal/decisions/md.md", "docs/internal/decisions/servo.md"]
+COVER = ["docs/internal/decisions/common.md", "docs/internal/decisions/md.md", "docs/internal/decisions/servo.md",
+         "docs/internal/decisions/output.md"]
 # 変わったら仕様書を点検し直す元
 WATCH = COVER + [
     "docs/internal/decisions/api.md",
@@ -38,7 +39,7 @@ WATCH = COVER + [
 ]
 BOARD_H = ROOT / "lib/mas/include/mas/can/core/board.h"
 
-NUM = r"(?:C|M|S|API)-\d+"
+NUM = r"(?:C|M|S|O|API)-\d+"
 ROW_CURRENT = re.compile(rf"^\|\s*({NUM})\s*\|")
 ROW_RETIRED = re.compile(rf"^\|\s*~~({NUM})~~\s*\|")
 CITE = re.compile(rf"(?<![\w-])({NUM})(?![\w-])")
