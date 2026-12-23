@@ -1,8 +1,8 @@
 # tools/spec_check.py --stamp が書く。docs/spec/ を点検した時の元の版（git の blob）
-5bee8474e333f8a33c794bf6f0d97dec77dc96fe docs/internal/decisions/common.md
+5e1149c38d26e30e1e97e96557c6ca7cd98831f4 docs/internal/decisions/common.md
 b808f5d4d0d18e88e22ca65cfa0992c84ceacd3c docs/internal/decisions/md.md
 0cc4e53913f273b47f6dc335aa5172aab4a13665 docs/internal/decisions/servo.md
-858ed709752593e3d3140ceae8e8d8bda716537c docs/internal/decisions/output.md
+1f165e3804fcf5e790908b6a1e9797baacf44701 docs/internal/decisions/output.md
 414194fa1e835b7869acfa6fd9c899bea4b35d0b docs/internal/decisions/api.md
 8f16d4518b4880d5767475e68522cdb346c5d953 lib/mas/include/mas/can/node.h
 42b2cf0f57ffcf0f4c6efe01ed4dc5be21d3d200 lib/mas/src/can/node.c
