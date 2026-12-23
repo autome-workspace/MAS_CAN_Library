@@ -19,6 +19,7 @@ MAS のロボットで、主制御が CAN で基板（モータードライバ�
 | [bus.md](bus.md) | 全種類に共通の決まり。物理層、E-stop、SYNC、起動の知らせ、指令の途絶、再起動 | 引く |
 | [md.md](md.md) | モータードライバーの指令、FB、動作 | 引く |
 | [servo.md](servo.md) | サーボの指令と動作 | 引く |
+| [output.md](output.md) | 汎用出力の指令と電磁弁の停止条件（未実装） | 引く |
 | [settings.md](settings.md) | 設定（基板の情報を読む、値を書く、保存する）と、全項目の一覧 | 引く |
 | [board.md](board.md) | 基板が守ること。守ることの確認表、基板の資料に書くこと、受信フィルタ、基板の種類の登録の手順、既存のファームが決まりと違う所 | 基板を作るとき、決まりを確かめる。ファームの書き方（node の使い方、ビルド、試し方）は案内の [`guide/board/`](../guide/board/start.md) |
 
@@ -32,7 +33,7 @@ bus.md から settings.md までは辞書で、1 つの決まりは 1 か所に�
 
 ## 保守（リポジトリを直す人へ）
 
-台帳（`docs/internal/decisions/` の common.md、md.md、servo.md、api.md）、`lib/mas` の core のヘッダ、`node.h`、`node.c`、`host.cpp` を変えたら、この仕様書を点検する（仕様書が「今の実装」を書いているため）。点検は [`tools/spec_check.py`](../../tools/spec_check.py) が手伝う。
+台帳（`docs/internal/decisions/` の common.md、md.md、servo.md、output.md、api.md）、`lib/mas` の core のヘッダ、`node.h`、`node.c`、`host.cpp` を変えたら、この仕様書を点検する（仕様書が「今の実装」を書いているため）。点検は [`tools/spec_check.py`](../../tools/spec_check.py) が手伝う。
 
 ```sh
 python3 tools/spec_check.py          # 点検が要るところを出す
