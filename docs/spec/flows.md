@@ -239,6 +239,7 @@
 | SYNC の途絶では止めない | [bus.md](bus.md) の 3.3 | C-90 |
 | MD の途絶の止め方 | [md.md](md.md) の 4.3、4.6 | M-57、M-58 |
 | サーボの途絶 | [servo.md](servo.md) の 3 | S-15 |
+| 汎用出力の指令が途絶えたときの動作 | [output.md](output.md) の3 | `O-4` |
 | 止まった後の bit 6–7 | [md.md](md.md) の 3.3 | M-20 |
 | 動き出すときのリセット | [md.md](md.md) の 4.2 | M-25 |
 | DLC の外の slot も途絶の時計が進む | [bus.md](bus.md) の 5 | C-42 |
